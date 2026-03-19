@@ -20,8 +20,8 @@ npm install -g @mariozechner/pi-coding-agent
 
 Use your classroom standard backend. Local is preferred for this module.
 
-- If using Ollama, start Ollama service first.
-- Ensure at least one model is available before launching Pi.
+- If using Ollama, start the Ollama service first
+- Ensure at least one model is available before launching Pi
 
 ## 4) Move into lab folder
 
@@ -43,6 +43,6 @@ Start with inspect-only prompt, then full task prompt.
 
 ## 7) Safety checklist before teaching
 
-- Confirm agent stays inside current lab folder.
-- Confirm agent explains plan before actions.
-- Confirm no package installs, no internet actions, no delete commands.
+- Confirm the agent stays inside the current lab folder
+- Confirm the agent explains plan before actions
+- Confirm no package installs, no internet actions, and no delete commands

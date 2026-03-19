@@ -4,6 +4,7 @@
 - Module 1: The Pi Handshake
 - Seeing the agent loop before trusting the agent
 - Audience: CS and junior IT/OT learners
+- Speaking support: `instructor/INSTRUCTOR_SPEAKER_NOTES.md`
 
 ## Slide 2 - Why this matters in industry
 - Capability is not control
@@ -11,15 +12,16 @@
 - Industrial baseline: bounded, auditable, human-supervised actions
 
 ## Slide 3 - Learning objectives
-- model vs tool vs harness
-- plan -> tool call -> observe -> correct
-- run in sandbox safely
-- explain human approval role
+- Explain model vs tool vs harness
+- Describe plan -> tool call -> observe -> correct
+- Run safely in a sandbox
+- Explain the human approval role
 
 ## Slide 4 - Key definitions
 - Model: reasoning and text generation
 - Tool: concrete capability (read, edit, run)
 - Harness: policy + execution boundary around model and tools
+- Concept reference: `instructor/WHAT_IS_PI.md`
 
 ## Slide 5 - Agent loop visual
 1. Inspect context
@@ -67,15 +69,15 @@
 - Discuss why this loop must be transparent
 
 ## Slide 13 - Debrief prompts
-- What did model reason?
-- What did harness execute?
-- What did human approve?
+- What did the model reason?
+- What did the harness execute?
+- What did the human approve?
 
 ## Slide 14 - Assessment rubric
-- conceptual understanding
-- safe execution discipline
-- technical completion
-- auditability and explanation
+- Conceptual understanding
+- Safe execution discipline
+- Technical completion
+- Auditability and explanation
 
 ## Slide 15 - Extension activity
 - Add AGENTS.md rule: list intended files before writing code

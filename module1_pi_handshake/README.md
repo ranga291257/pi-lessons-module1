@@ -9,6 +9,11 @@ This package contains ready-to-use teaching materials and two lab variants for M
 - `lab_equipment/` - equipment health scoring lab
 - `lab_alarm/` - alarm/event triage lab variant
 
+## Instructor lecture support
+
+- `instructor/WHAT_IS_PI.md` (concept note for opening block)
+- `instructor/INSTRUCTOR_SPEAKER_NOTES.md` (opening/demo/closing speaking cues)
+
 ## Instructor runnable code
 
 - `instructor/solutions/health_check.py`

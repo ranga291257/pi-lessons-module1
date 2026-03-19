@@ -8,7 +8,7 @@ So you must verify and govern every action.
 ## Your task
 Create a Python script that:
 - reads `equipment.csv`
-- computes a simple health score (0-100)
+- computes a simple health score (0 to 100)
 - writes `report.txt`
 - writes `run_log.txt`
 
