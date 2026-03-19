@@ -1,0 +1,8 @@
+Equipment Health Summary
+========================
+
+P-101: score=94, status=GOOD, vibration=2.1, temp=62, last inspection=15 days ago, leak=0
+P-102: score=21, status=ATTENTION, vibration=6.8, temp=88, last inspection=95 days ago, leak=1
+E-201: score=80, status=GOOD, vibration=1.2, temp=71, last inspection=45 days ago, leak=0
+C-301: score=8, status=ATTENTION, vibration=7.5, temp=93, last inspection=120 days ago, leak=1
+TK-401: score=95, status=GOOD, vibration=0.5, temp=34, last inspection=20 days ago, leak=0

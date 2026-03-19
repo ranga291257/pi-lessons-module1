@@ -1,0 +1,15 @@
+Suggested simple event attention score idea:
+Start at 100 points.
+Subtract:
+- up to 40 points for long acknowledge delay
+- 5/15/30 points for LOW/MEDIUM/HIGH priority
+- up to 20 points for repeated alarms
+- 20 points if interlock_trip = 1
+
+Clamp final score between 0 and 100.
+Classify:
+- 75-100: NORMAL
+- 50-74: WATCH
+- 0-49: ACTION
+
+This is not a plant-approved alarm philosophy model. It is only a training exercise.

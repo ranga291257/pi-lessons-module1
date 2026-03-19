@@ -1,0 +1,10 @@
+Alarm/Event Attention Summary
+=============================
+
+A-1001 (P-102): score=12, status=ACTION, priority=HIGH, ack_delay=20 min, repeats=2, interlock_trip=1
+A-1002 (E-201): score=74, status=WATCH, priority=MEDIUM, ack_delay=5 min, repeats=1, interlock_trip=0
+A-1003 (TK-401): score=92, status=NORMAL, priority=LOW, ack_delay=2 min, repeats=0, interlock_trip=0
+A-1004 (C-301): score=0, status=ACTION, priority=HIGH, ack_delay=30 min, repeats=4, interlock_trip=1
+A-1005 (P-101): score=59, status=WATCH, priority=MEDIUM, ack_delay=12 min, repeats=2, interlock_trip=0
+
+Totals: NORMAL=1, WATCH=2, ACTION=2

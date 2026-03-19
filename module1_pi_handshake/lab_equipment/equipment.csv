@@ -1,0 +1,6 @@
+tag,last_inspection_days_ago,vibration_mm_s,temperature_c,leak_flag
+P-101,15,2.1,62,0
+P-102,95,6.8,88,1
+E-201,45,1.2,71,0
+C-301,120,7.5,93,1
+TK-401,20,0.5,34,0

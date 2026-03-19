@@ -1,0 +1,10 @@
+Suggested simple health score idea:
+Start at 100 points.
+Subtract:
+- up to 30 points for days since inspection
+- up to 30 points for high vibration
+- up to 30 points for high temperature
+- 10 points if leak_flag = 1
+
+Clamp final score between 0 and 100.
+This is not a plant-approved model. It is only a training exercise.
